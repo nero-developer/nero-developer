@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9CA3AF&height=140&section=header&text=nero-developer&fontColor=FFFFFF&fontSize=44&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9CA3AF&height=140&section=header&text=Nero&fontColor=FFFFFF&fontSize=44&fontAlignY=38"/>
 
 <div align="center">
 
@@ -7,14 +7,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Nero&color=9CA3AF&label=VISITAS&style=flat-square)
 
 </div>
-
-<br>
-
-## Sobre mim
-
-Desenvolvedor High-Level focado em CSharp e Typescript, atual dono do Astra Loader e Administrador do Lemon Studio
-
-<br>
 
 ## Tecnologias
 
