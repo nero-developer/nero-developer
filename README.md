@@ -12,12 +12,12 @@
 
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-9CA3AF?style=for-the-badge&logo=csharp&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-9CA3AF?style=for-the-badge&logo=dart&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-9CA3AF?style=for-the-badge&logo=html5&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-9CA3AF?style=for-the-badge&logo=css3&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-9CA3AF?style=for-the-badge&logo=flutter&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-9CA3AF?style=for-the-badge&logo=swift&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-9CA3AF?style=for-the-badge&logo=dotnet&logoColor=512BD4)
+![Dart](https://img.shields.io/badge/Dart-9CA3AF?style=for-the-badge&logo=dart&logoColor=0175C2)
+![HTML5](https://img.shields.io/badge/HTML5-9CA3AF?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-9CA3AF?style=for-the-badge&logo=css&logoColor=663399)
+![Flutter](https://img.shields.io/badge/Flutter-9CA3AF?style=for-the-badge&logo=flutter&logoColor=02569B)
+![Swift](https://img.shields.io/badge/Swift-9CA3AF?style=for-the-badge&logo=swift&logoColor=F05138)
 
 </div>
 
