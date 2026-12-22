@@ -14,9 +14,6 @@
 
 ![C#](https://img.shields.io/badge/C%23-9CA3AF?style=for-the-badge&logo=csharp&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-9CA3AF?style=for-the-badge&logo=dart&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-9CA3AF?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-9CA3AF?style=for-the-badge&logo=typescript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-9CA3AF?style=for-the-badge&logo=nodedotjs&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-9CA3AF?style=for-the-badge&logo=html5&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-9CA3AF?style=for-the-badge&logo=css3&logoColor=black)
 
