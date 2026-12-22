@@ -2,13 +2,13 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=6B7280&size=26&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+o+nero;Desenvolvedor+High-Level;Bem-vindo+ao+meu+GitHub)](https://github.com/nero-developer)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=6B7280&size=26&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+I+am+nero;Full-Stack+Developer;Welcome+to+my+perfil)](https://github.com/nero-developer)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nero&color=9CA3AF&label=VISITAS&style=flat-square)
 
 </div>
 
-## Tecnologias
+## Technologies
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 </div>
 
-## Estatísticas
+## Statistics
 
 <div align="center">
 
@@ -32,7 +32,7 @@
 
 <br>
 
-## Contato
+## Contact
 
 <div align="center">
 
